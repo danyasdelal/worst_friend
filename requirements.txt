@@ -1,0 +1,6 @@
+aiogram==3.4.1
+pydantic-settings
+SQLAlchemy==2.0.28
+aiosqlite==0.20.0
+gspread
+google-auth
